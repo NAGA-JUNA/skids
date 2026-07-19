@@ -1,0 +1,50 @@
+:root{--bg:#0f172a;--panel:#111827;--ink:#e5e7eb;--mute:#94a3b8;--brand:#22d3ee;--brand2:#a78bfa;--ok:#10b981;--warn:#f59e0b;--err:#ef4444;--card:#0b1220;--border:#1f2937}
+*{box-sizing:border-box}html,body{margin:0;padding:0;background:var(--bg);color:var(--ink);font:14px/1.5 system-ui,-apple-system,Segoe UI,Roboto,sans-serif}
+a{color:var(--brand);text-decoration:none}a:hover{text-decoration:underline}
+.app{display:grid;grid-template-columns:240px 1fr;min-height:100vh}
+.sidebar{background:#0b1220;border-right:1px solid var(--border);padding:16px}
+.sidebar .brand{font-weight:700;font-size:18px;margin:6px 8px 18px;color:#fff}
+.sidebar .brand span{background:linear-gradient(90deg,var(--brand),var(--brand2));-webkit-background-clip:text;background-clip:text;color:transparent}
+.sidebar nav{display:flex;flex-direction:column;gap:2px}
+.sidebar nav a{color:var(--ink);padding:9px 10px;border-radius:8px}
+.sidebar nav a:hover{background:#111827;text-decoration:none}
+.content{display:flex;flex-direction:column;min-width:0}
+.topbar{display:flex;justify-content:space-between;align-items:center;padding:14px 20px;border-bottom:1px solid var(--border);background:#0b1220}
+.who .pill{background:#1f2937;padding:2px 8px;border-radius:999px;font-size:11px;margin-left:6px;color:var(--mute)}
+.wrap{padding:20px;max-width:1200px;width:100%}
+.flash{margin:10px 20px;padding:10px 14px;border-radius:8px;background:#1f2937;border:1px solid var(--border)}
+.flash.success{border-color:#065f46;background:#052e26;color:#a7f3d0}
+.flash.error{border-color:#7f1d1d;background:#2b0d0d;color:#fecaca}
+.card{background:var(--card);border:1px solid var(--border);border-radius:12px;padding:18px;margin-bottom:16px}
+.card h2{margin:0 0 12px;font-size:16px}
+.grid{display:grid;gap:16px}
+.grid.kpi{grid-template-columns:repeat(auto-fit,minmax(180px,1fr))}
+.kpi .card{padding:14px}
+.kpi .n{font-size:26px;font-weight:700;color:#fff}
+.kpi .l{color:var(--mute);font-size:12px;text-transform:uppercase;letter-spacing:.06em}
+.grid.two{grid-template-columns:1fr 1fr}
+@media(max-width:900px){.grid.two{grid-template-columns:1fr}.app{grid-template-columns:1fr}.sidebar{display:none}}
+.table{width:100%;border-collapse:collapse}
+.table th,.table td{padding:10px;border-bottom:1px solid var(--border);text-align:left;vertical-align:middle}
+.table th{color:var(--mute);font-weight:600;font-size:12px;text-transform:uppercase;letter-spacing:.04em}
+.btn{display:inline-block;background:var(--brand);color:#0b1220;padding:8px 14px;border-radius:8px;border:0;cursor:pointer;font-weight:600}
+.btn.secondary{background:#1f2937;color:var(--ink)}
+.btn.danger{background:var(--err);color:#fff}
+.btn.small{padding:5px 10px;font-size:12px}
+.input,select,textarea{background:#0b1220;border:1px solid var(--border);color:var(--ink);padding:9px 10px;border-radius:8px;width:100%;font:inherit}
+label{display:block;margin:0 0 6px;color:var(--mute);font-size:12px}
+.row{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px;margin-bottom:12px}
+.actions{display:flex;gap:8px;flex-wrap:wrap}
+.badge{display:inline-block;padding:2px 8px;border-radius:999px;font-size:11px;background:#1f2937;color:var(--mute)}
+.badge.ok{background:#052e26;color:#a7f3d0}
+.badge.warn{background:#3f2d09;color:#fde68a}
+.badge.err{background:#2b0d0d;color:#fecaca}
+.badge.info{background:#0b2338;color:#bae6fd}
+.auth{display:grid;place-items:center;min-height:100vh;background:radial-gradient(1200px 500px at 20% 0%,#1e293b,transparent),radial-gradient(900px 400px at 100% 100%,#312e81,transparent),#0f172a}
+.auth .box{background:var(--card);border:1px solid var(--border);border-radius:14px;padding:26px;width:360px}
+.auth h1{margin:0 0 6px;color:#fff}
+.auth p{color:var(--mute);margin:0 0 18px}
+.pagination{display:flex;gap:6px;margin-top:12px}
+.pagination a,.pagination span{padding:6px 10px;border-radius:6px;background:#1f2937}
+.pagination .cur{background:var(--brand);color:#0b1220;font-weight:700}
+@media print{.sidebar,.topbar,.actions,.no-print{display:none!important}.app{grid-template-columns:1fr}body{background:#fff;color:#000}.card{border-color:#ddd;background:#fff}.table th,.table td{border-color:#ddd}}
